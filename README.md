@@ -29,19 +29,19 @@ The application follows a **two-stage LLM pipeline**:
 ### Workflow
 
 User Message
-     ↓
+↓
 Intent Classifier (LLM)
-     ↓
+↓
 Intent JSON
-     ↓
+↓
 Prompt Router
-     ↓
+↓
 Expert Persona Prompt
-     ↓
+↓
 Response Generation (LLM)
-     ↓
+↓
 Final Response
-     ↓
+↓
 Logging
 
 

@@ -26,8 +26,9 @@ The application follows a **two-stage LLM pipeline**:
    * Based on the detected intent, the request is routed to a specialized expert persona.
    * The system then generates the final response using a second LLM call.
 
-### Workflow
 
+### Workflow
+```
 User Message
 ↓
 Intent Classifier (LLM)
@@ -43,7 +44,7 @@ Response Generation (LLM)
 Final Response
 ↓
 Logging
-
+```
 
 ## Expert Personas
 The router directs queries to one of the following expert prompts:
